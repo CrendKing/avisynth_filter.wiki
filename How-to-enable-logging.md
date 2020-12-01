@@ -3,7 +3,7 @@ AviSynth Filter v0.7.0 and above comes with logging functionality. When enabled,
 To enable,
 
 1. Open Registry Editor (`regedit.exe`)
-2. Navigate to `HKEY_CURRENT_USER\SOFTWARE\AviSynthFilter`. You should be able to see some other values there if you already have used the filter before.
+2. Navigate to `HKEY_CURRENT_USER\SOFTWARE\AviSynthFilter`. You should be able to see some other values there if you already have used the filter before. If you don't see an `AviSynthFilter` key, create one under `HKEY_CURRENT_USER\SOFTWARE`.
 3. Create a new String Value called `LogFile`
 4. Set the value to be the path of the log file. For example, `C:\avisynth_filter.log`
 
