@@ -15,7 +15,8 @@ More discussion and design choices can be found at https://github.com/CrendKing/
 ### Example
 ```
 AvsFile = C:\movie.avs
-Formats = 2047
+InputFormat_I420 = false
+InputFormat_IYUV = false
 OutputThreads = 1
 RemoteControl = false
 LogFile = C:\avsf.log
