@@ -7,4 +7,6 @@ To enable,
 3. Create a new String Value called `LogFile`
 4. Set the value to be the path of the log file. For example, `C:\avisynth_filter.log`
 
+For portable installation, add a new key `LogFile` with the desired path of the log file to the ini file.
+
 Now play a video file with the filter enabled. You should see the log file created at the configured path. If the log file is too large to upload, try to compress it with tools such as [7-Zip](https://www.7-zip.org/).
